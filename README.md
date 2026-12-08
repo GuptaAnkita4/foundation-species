@@ -1,4 +1,4 @@
-# Foundation species cover reshapes biodiversity-area relationships and trophic structure in waterbird communities
+# Scale-dependent effects of foundation species reshape biodiversity–area relationships
 
 **R version:** 4.3.1\
 **Repository DOI:** (to be added upon acceptance)
@@ -9,7 +9,7 @@
 
 This repository contains analysis and figure-generation code for the manuscript:
 
-> *Foundation species cover reshapes biodiversity-area relationships and trophic structure in waterbird communities.*
+> *Scale-dependent effects of foundation species reshape biodiversity–area relationships.*
 
 The project investigates how foundation species (emergent vegetation) and trophic-level structure shape biodiversity–area and abundance–area relationships (SARs and AARs) across small, seasonal wetlands in an irrigated agricultural landscape.
 
@@ -76,14 +76,14 @@ renv::restore()
 | `00_create_datasets.R` | Builds every derived dataset (species–area tables, trophic distributions, GLM data, functional-diversity tables) from `data/processed/`. | `Data/derived/<date>/{summer,winter}_trophic_metrics.csv` + `manifest.json` |
 | `01_eda_waterbirds.R` | Exploratory analyses of richness, abundance, and foundation-species cover distributions. | `reports/eda/*.png` |
 | `02_SAR_AAR.R` | Fits baseline Species–Area and Abundance–Area Relationships (`sars::sar_power()`). | Fig. 1, panels d–g (`Figures/SAR_AAR.png`) |
-| `02b_figureS1_render.R` | Standalone render of the SAR/AAR fits for the supplement, reading the most recent `results/sar_aar/<date>/` output. | Fig. S1 (`Figures/FigureS1_SAR_AAR.png`) |
+| `02b_figureS1_render.R` | Standalone render of the SAR/AAR fits for the supplement, reading the most recent `results/sar_aar/<date>/` output. | Fig. S4.1 (`Figures/FigureS1_SAR_AAR.png`) |
 | `03_species-area-foundationspecies-models.R` | Tests categorical foundation-species (FS) cover effects on richness and abundance using GLMMs. | Fig. 2 (`Figures/SAR_WV_combined_color.png`), `results/models/<date>/` |
 | `03b_analysis_wv_interactions_continuous.R.R` | *(Exploratory — not run by default; see below.)* Continuous/quadratic vegetation-cover interaction models. Not referenced by any current figure or table. | `Figures/SAR_WV_continuous_*.png`, `results/models_continuous/<date>/` |
 | `04_area-trophic-interaction.R` | Fits trophic-level SAR and AAR models (herbivores, omnivores, carnivores). | Fig. 4 (`Figures/troph_A_combined_color.png`), `results/trophic_sar/<date>/` |
 | `05_fseffects_areaclass.R` | Tests size × FS interactions using discrete wetland size classes. | Fig. 3 (`Figures/hotspots_ci_row.png`), `results/hotspots_area_veg/<date>/` |
-| `06_trophic-reponse-to-fs.R` | Models trophic-level (herbivore/omnivore/carnivore) presence and abundance responses to FS cover. | Fig. S3 (`Figures/Herbivore_Presence_Abundance.png` + Omnivore/Carnivore equivalents), `results/trophic/<date>/` |
+| `06_trophic-reponse-to-fs.R` | Models trophic-level (herbivore/omnivore/carnivore) presence and abundance responses to FS cover. | Fig. S4.3 (`Figures/Herbivore_Presence_Abundance.png` + Omnivore/Carnivore equivalents), `results/trophic/<date>/` |
 | `07_biomass_fseffects_supp.R` | *(Exploratory — not run by default; see below.)* Tweedie biomass–area–FS models. Not referenced by any current figure or table. | `Figures/biomass_tweedie_*.png`, `results/biomass_area_wv/<date>/` |
-| `08_figureS2_size_veg_diversity.R` | Size × vegetation-class diversity summary. | Fig. S2 (`Figures/FigureS2_size_veg_diversity.png`), `results/figureS2_size_veg/<date>/` |
+| `08_figureS2_size_veg_diversity.R` | Size × vegetation-class diversity summary. | Fig. S4.2 (`Figures/FigureS2_size_veg_diversity.png`), `results/figureS2_size_veg/<date>/` |
 
 ------------------------------------------------------------------------
 
